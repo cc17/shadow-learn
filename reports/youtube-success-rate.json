@@ -1,0 +1,94 @@
+{
+  "sample_count": 12,
+  "success_count": 11,
+  "success_rate": 0.9167,
+  "target": 0.8,
+  "target_met": true,
+  "results": [
+    {
+      "id": "9mIYleesmSU",
+      "source": "BBC Learning English",
+      "topic": "Hangry",
+      "success": true,
+      "cues": 172
+    },
+    {
+      "id": "dKUwijDI2KE",
+      "source": "BBC Learning English",
+      "topic": "Manbags",
+      "success": true,
+      "cues": 149
+    },
+    {
+      "id": "yz4a2soLDl4",
+      "source": "BBC Learning English",
+      "topic": "Foodies",
+      "success": true,
+      "cues": 182
+    },
+    {
+      "id": "Cn0oOdwryPo",
+      "source": "BBC Learning English",
+      "topic": "Parents and children",
+      "success": true,
+      "cues": 164
+    },
+    {
+      "id": "Fxh3HeJvRhw",
+      "source": "BBC Learning English",
+      "topic": "The internet",
+      "success": true,
+      "cues": 165
+    },
+    {
+      "id": "ToRnkFlsK9s",
+      "source": "English vocabulary",
+      "topic": "Important words",
+      "success": false,
+      "status": 404,
+      "error": "Captions are disabled for this video."
+    },
+    {
+      "id": "Y7yS8eUYPGE",
+      "source": "English listening",
+      "topic": "Advanced listening",
+      "success": true,
+      "cues": 18410
+    },
+    {
+      "id": "LRTbEvHAX2o",
+      "source": "English conversation",
+      "topic": "Using take",
+      "success": true,
+      "cues": 943
+    },
+    {
+      "id": "xtcH9aDvAVI",
+      "source": "Slow English",
+      "topic": "Everyday sentences",
+      "success": true,
+      "cues": 400
+    },
+    {
+      "id": "nt-t0k3Trb4",
+      "source": "English vocabulary",
+      "topic": "Essential words",
+      "success": true,
+      "cues": 11998
+    },
+    {
+      "id": "1UxrV0YdJtg",
+      "source": "English vocabulary",
+      "topic": "Essential words part 1",
+      "success": true,
+      "cues": 12622
+    },
+    {
+      "id": "xEw27vDayGs",
+      "source": "English vocabulary",
+      "topic": "Essential words part 3",
+      "success": true,
+      "cues": 15355
+    }
+  ]
+}

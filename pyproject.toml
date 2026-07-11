@@ -1,0 +1,35 @@
+[project]
+name = "shadow-learn"
+version = "0.1.0"
+description = "YouTube English caption learning web app with a FastAPI backend and React frontend."
+requires-python = ">=3.9"
+dependencies = [
+  "fastapi>=0.111.0",
+  "httpx>=0.27.0",
+  "pydantic>=2.7.0",
+  "pydantic-settings>=2.2.1",
+  "uvicorn[standard]>=0.29.0",
+  "youtube-transcript-api>=0.6.2",
+]
+
+[project.optional-dependencies]
+dev = [
+  "httpx>=0.27.0",
+  "pytest>=8.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["backend/tests"]
+pythonpath = ["backend"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py39"
+
+[tool.setuptools.packages.find]
+where = ["backend"]
+include = ["app*"]
+
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
